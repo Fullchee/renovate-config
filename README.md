@@ -18,5 +18,6 @@ Shared [Renovate](https://docs.renovatebot.com/) preset for Fullchee's personal 
 - **Labels**: PRs and the Dependency Dashboard get `dependencies`, so `/triage` skips the dashboard.
 - **Auto-merge**: minor, patch, pin and digest updates merge once CI passes; majors stay manual.
 - **Dashboard**: pinned to the top of Issues.
+- **GitHub Actions**: pinned to commit hashes, with the version in a comment, as zizmor asks.
 
 A repo overrides any of these in its own `renovate.json`.
