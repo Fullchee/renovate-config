@@ -21,3 +21,7 @@ Shared [Renovate](https://docs.renovatebot.com/) preset for Fullchee's personal 
 - **GitHub Actions**: pinned to commit hashes, with the version in a comment, as zizmor asks.
 
 A repo overrides any of these in its own `renovate.json`.
+
+## Sub-presets
+
+- **`orca-plugin`**: for Orca plugins. Updates bun packages and the `ORCA_VERSION` that CI installs, and skips GitHub Actions because `gh actions-lock` must rewrite them. Use `"extends": ["github>Fullchee/renovate-config", "github>Fullchee/renovate-config:orca-plugin"]`.
